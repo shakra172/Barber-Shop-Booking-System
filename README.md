@@ -7,7 +7,7 @@ A web application built with PHP and MySQL for booking barber shop appointments 
 **Course:** Web Application Development (PHP & MySQL)  
 **Class:** CA236
 
-## Group Members (Group 1)
+## Group Members (Group 12)
 
 | No. | Name | ID |
 |-----|------|----|
