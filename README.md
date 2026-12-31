@@ -32,6 +32,10 @@ control panel. All website content is read from the database.
 - Dashboard with select, insert, update and delete functions
 - Online booking that prevents double booking of a barber
 - Form validation, hashed passwords, prepared statements and CSRF protection
+- ## Our Work
+
+Our group set up, ran, checked and published this project on GitHub.
+AI (Claude by Anthropic) built the code, database and documentation and guided us.
 
 ## User Roles
 
@@ -78,4 +82,4 @@ barber/
 3. Open `http://localhost/phpmyadmin`, click **Import** and choose `database.sql`
 4. Open `http://localhost/barber`
 
-**Default admin:** username `admin`, password `Admin@123`
+   
